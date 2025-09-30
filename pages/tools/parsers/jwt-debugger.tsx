@@ -1,10 +1,10 @@
-import Navbar from '../components/Navbar';
-import Footer from '../components/Footer';
-import styles from '../styles/Home.module.css';
+import Navbar from '../../components/core/Navbar';
+import Footer from '../../components/core/Footer';
+import styles from '../../styles/Home.module.css';
 import Head from 'next/head';
 import dynamic from 'next/dynamic';
 
-const JWTDebugger = dynamic(() => import('../components/JWTDebugger'), { ssr: false });
+const JWTDebugger = dynamic(() => import('../../features/jwt-debugger/components/JWTDebugger'), { ssr: false });
 
 export default function JWTDebuggerPage() {
   return (

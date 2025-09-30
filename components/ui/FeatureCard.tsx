@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import styles from '../styles/FeatureCard.module.css';
+import styles from '../../styles/FeatureCard.module.css';
 import { IconType } from 'react-icons';
 
 interface FeatureCardProps {

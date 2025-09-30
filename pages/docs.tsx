@@ -1,5 +1,5 @@
-import Navbar from '../components/Navbar';
-import Footer from '../components/Footer';
+import Navbar from '../components/core/Navbar';
+import Footer from '../components/core/Footer';
 import styles from '../styles/Home.module.css';
 
 export default function Docs() {

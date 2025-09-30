@@ -1,7 +1,7 @@
 import { useState, ChangeEvent, useRef } from 'react';
 import { jwtDecode } from 'jwt-decode';
-import styles from '../styles/JWTDebugger.module.css';
-import JsonHighlighter from './JsonHighlighter';
+import styles from '../../../styles/JWTDebugger.module.css';
+import JsonHighlighter from '../../../components/ui/JsonHighlighter';
 
 interface DecodedToken {
   [key: string]: any;

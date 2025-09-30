@@ -1,4 +1,4 @@
-import styles from '../styles/JsonHighlighter.module.css';
+import styles from '../../styles/JsonHighlighter.module.css';
 
 interface JsonHighlighterProps {
   json: object;

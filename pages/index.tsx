@@ -1,10 +1,10 @@
 
 import Head from 'next/head';
-import Navbar from '../components/Navbar';
-import FeatureCard from '../components/FeatureCard';
-import Footer from '../components/Footer';
+import Navbar from '../components/core/Navbar';
+import FeatureCard from '../components/ui/FeatureCard';
+import Footer from '../components/core/Footer';
 import styles from '../styles/Home.module.css';
-import { FaCode, FaCodepen, FaRegFileCode, FaAlignLeft, FaBolt, FaCheckCircle, FaKey } from 'react-icons/fa';
+import { FaCode, FaCodepen, FaRegFileCode, FaAlignLeft, FaBolt, FaCheckCircle, FaKey, FaExchangeAlt, FaLink } from 'react-icons/fa';
 
 export default function Home() {
   return (
@@ -18,32 +18,55 @@ export default function Home() {
       <Navbar />
 
       <main className={styles.main}>
+        <div className={styles.hero}>
+          <h1 className={styles.title}>The Ultimate Developer Toolkit</h1>
+          <p className={styles.description}>
+            A collection of powerful, open-source tools to make your development workflow seamless.
+          </p>
+        </div>
+
         <div className={styles.grid}>
           <FeatureCard
             icon={FaKey}
             title="JWT Debugger"
             description="Decode and inspect your JSON Web Tokens."
-            href="/jwt-debugger"
+            href="/tools/jwt-debugger"
           />
           <FeatureCard
             icon={FaCode}
             title="JSON Compare"
             description="Compare two JSON objects and highlight the differences."
+            href="/tools/json"
           />
           <FeatureCard
             icon={FaCodepen}
             title="JSON Tree Viewer"
             description="Visualize your JSON data in a collapsible tree view."
+            href="/tools/json"
           />
           <FeatureCard
             icon={FaRegFileCode}
             title="JSON Formatter"
             description="Beautify and validate your JSON data with ease."
+            href="/tools/json"
+          />
+          <FeatureCard
+            icon={FaExchangeAlt}
+            title="Base64 Encoder/Decoder"
+            description="Encode and decode Base64 strings."
+            href="/tools/base64"
+          />
+          <FeatureCard
+            icon={FaLink}
+            title="URL Encoder/Decoder"
+            description="Encode and decode URL-safe strings."
+            href="/tools/url-encoder"
           />
           <FeatureCard
             icon={FaBolt}
             title="API Testing"
             description="Test your REST and GraphQL APIs with a simple interface."
+            href="/tools/api-tools"
           />
           <FeatureCard
             icon={FaAlignLeft}
