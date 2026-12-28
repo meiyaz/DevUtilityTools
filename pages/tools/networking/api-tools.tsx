@@ -1,16 +1,10 @@
-import Navbar from '../../components/core/Navbar';
-import Footer from '../../components/core/Footer';
-import styles from '../../styles/Home.module.css';
+import ToolPage from '../../../components/core/ToolPage';
+import ApiTester from '../../../features/api/components/ApiTester';
 
-export default function ApiTools() {
+export default function ApiTesterPage() {
   return (
-    <div className={styles.container}>
-      <Navbar />
-      <main className={styles.main}>
-        <h1 className={styles.title}>API Tools</h1>
-        <p className={styles.description}>Tools for testing and interacting with APIs.</p>
-      </main>
-      <Footer />
-    </div>
+    <ToolPage title="API Tester" description="Send a request and see the status, headers and response.">
+      <ApiTester />
+    </ToolPage>
   );
 }

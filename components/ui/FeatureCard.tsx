@@ -6,12 +6,12 @@ interface FeatureCardProps {
   icon: IconType;
   title: string;
   description: string;
-  href?: string;
+  href: string;
 }
 
 export default function FeatureCard({ icon: Icon, title, description, href }: FeatureCardProps) {
   return (
-    <Link href={href || '#'} className={styles.card}>
+    <Link href={href} className={styles.card}>
       <div className={styles.icon}>
         <Icon size={64} />
       </div>

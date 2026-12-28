@@ -117,4 +117,14 @@
   .footer a:hover {
     color: var(--primary-color);
   }
-  
+
+  @media (max-width: 760px) {
+    .title {
+      font-size: 2.25rem;
+    }
+
+    .container {
+      padding-left: 1rem;
+      padding-right: 1rem;
+    }
+  }

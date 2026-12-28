@@ -1,17 +1,11 @@
+import ToolPage from '../../../components/core/ToolPage';
+import Converter from '../../../features/converter/components/Converter';
+import { decodeUrl, encodeUrl } from '../../../lib/tools';
 
-import Navbar from '../../components/core/Navbar';
-import Footer from '../../components/core/Footer';
-import styles from '../../styles/Home.module.css';
-
-export default function UrlEncoder() {
+export default function ConverterPage() {
   return (
-    <div className={styles.container}>
-      <Navbar />
-      <main className={styles.main}>
-        <h1 className={styles.title}>URL Encoder/Decoder</h1>
-        <p className={styles.description}>Encode and decode URL-safe strings with ease.</p>
-      </main>
-      <Footer />
-    </div>
+    <ToolPage title="URL Encoder/Decoder" description="Encode and decode text for use in web addresses.">
+      <Converter encode={encodeUrl} decode={decodeUrl} optionLabel="Keep a whole URL’s / ? & and : as they are" sample="name=Tea & snacks" />
+    </ToolPage>
   );
 }

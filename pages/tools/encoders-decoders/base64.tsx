@@ -1,17 +1,11 @@
+import ToolPage from '../../../components/core/ToolPage';
+import Converter from '../../../features/converter/components/Converter';
+import { decodeBase64, encodeBase64 } from '../../../lib/tools';
 
-import Navbar from '../../components/core/Navbar';
-import Footer from '../../components/core/Footer';
-import styles from '../../styles/Home.module.css';
-
-export default function Base64() {
+export default function ConverterPage() {
   return (
-    <div className={styles.container}>
-      <Navbar />
-      <main className={styles.main}>
-        <h1 className={styles.title}>Base64 Encoder/Decoder</h1>
-        <p className={styles.description}>Encode and decode Base64 strings with ease.</p>
-      </main>
-      <Footer />
-    </div>
+    <ToolPage title="Base64 Encoder/Decoder" description="Encode and decode Base64 text, including Tamil, emoji and other Unicode.">
+      <Converter encode={encodeBase64} decode={decodeBase64} optionLabel="Safe for URLs" sample="Hello, வணக்கம்" />
+    </ToolPage>
   );
 }

@@ -1,5 +1,6 @@
 import '../styles/globals.css';
 import { AppProps } from 'next/app';
+import Head from 'next/head';
 import { useEffect } from 'react';
 
 function MyApp({ Component, pageProps }: AppProps) {
@@ -8,7 +9,15 @@ function MyApp({ Component, pageProps }: AppProps) {
     document.documentElement.setAttribute('data-theme', theme);
   }, []);
 
-  return <Component {...pageProps} />;
+  return (
+    <>
+      <Head>
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="icon" href="/favicon.svg" />
+      </Head>
+      <Component {...pageProps} />
+    </>
+  );
 }
 
 export default MyApp;

@@ -1,16 +1,10 @@
-import Navbar from '../../components/core/Navbar';
-import Footer from '../../components/core/Footer';
-import styles from '../../styles/Home.module.css';
+import ToolPage from '../../components/core/ToolPage';
+import Utilities from '../../features/utils/components/Utilities';
 
-export default function Utils() {
+export default function UtilitiesPage() {
   return (
-    <div className={styles.container}>
-      <Navbar />
-      <main className={styles.main}>
-        <h1 className={styles.title}>Utilities</h1>
-        <p className={styles.description}>A collection of useful developer utilities.</p>
-      </main>
-      <Footer />
-    </div>
+    <ToolPage title="Utilities" description="Make UUIDs, convert timestamps and hash text.">
+      <Utilities />
+    </ToolPage>
   );
 }

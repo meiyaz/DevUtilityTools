@@ -1,0 +1,208 @@
+.tool {
+  width: 100%;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+  font-weight: 500;
+  min-width: 0;
+}
+
+.area,
+.input,
+.select {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--textarea-border);
+  border-radius: 8px;
+  background: var(--textarea-background);
+  color: var(--textarea-text);
+  font-family: monospace;
+  font-size: 1rem;
+}
+
+.area {
+  min-height: 260px;
+  resize: vertical;
+}
+
+.short {
+  min-height: 110px;
+}
+
+.select {
+  width: auto;
+  font-family: inherit;
+}
+
+.grow {
+  flex: 1 1 16rem;
+}
+
+.button {
+  padding: 0.65rem 1.2rem;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  background: var(--card-background);
+  color: var(--text-color);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover:not(:disabled) {
+  border-color: var(--primary-color);
+}
+
+.button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+.primary,
+.button[aria-pressed='true'] {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #ffffff;
+}
+
+.check {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.output {
+  margin: 0;
+  padding: 1rem;
+  min-height: 3rem;
+  max-height: 32rem;
+  overflow: auto;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  background: var(--pre-background);
+  font-family: monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.error {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  color: var(--error-text);
+  background: var(--error-background);
+}
+
+.note {
+  margin: 0;
+  color: var(--text-secondary);
+}
+
+.good {
+  color: #6ee7b7;
+}
+
+.bad {
+  color: #fca5a5;
+}
+
+.changed {
+  color: #fcd34d;
+}
+
+.panel {
+  display: grid;
+  gap: 0.9rem;
+  padding: 1.25rem;
+  border: 1px solid var(--card-border);
+  border-radius: 8px;
+  background: var(--card-background);
+}
+
+.panel h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.panel .output,
+.panel .input,
+.panel .area {
+  background: var(--background-color);
+}
+
+.diffs {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.diffs th,
+.diffs td {
+  padding: 0.6rem 0.75rem;
+  border-bottom: 1px solid var(--card-border);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.diffs td {
+  font-family: monospace;
+}
+
+.tree {
+  padding-left: 1.2rem;
+}
+
+.tree summary {
+  margin-left: -1.2rem;
+  cursor: pointer;
+}
+
+.output mark {
+  background: #fcd34d;
+  color: #111827;
+  border-radius: 2px;
+}
+
+.output mark:nth-of-type(even) {
+  background: #7dd3fc;
+}
+
+.docs {
+  max-width: 760px;
+  width: 100%;
+  line-height: 1.7;
+}
+
+.docs a {
+  color: var(--primary-color);
+  text-decoration: underline;
+}
+
+.tool :focus-visible {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+@media (max-width: 760px) {
+  .two {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

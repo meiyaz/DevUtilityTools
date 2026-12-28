@@ -1,16 +1,10 @@
-import Navbar from '../../components/core/Navbar';
-import Footer from '../../components/core/Footer';
-import styles from '../../styles/Home.module.css';
+import ToolPage from '../../../components/core/ToolPage';
+import JsonTools from '../../../features/json/components/JsonTools';
 
-export default function JsonTools() {
+export default function JsonToolsPage() {
   return (
-    <div className={styles.container}>
-      <Navbar />
-      <main className={styles.main}>
-        <h1 className={styles.title}>JSON Tools</h1>
-        <p className={styles.description}>Tools for working with JSON data.</p>
-      </main>
-      <Footer />
-    </div>
+    <ToolPage title="JSON Tools" description="Format, check, browse and compare JSON.">
+      <JsonTools />
+    </ToolPage>
   );
 }

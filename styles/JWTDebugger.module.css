@@ -100,3 +100,10 @@
   background-position: 10px center;
   border-radius: 8px;
 }
+
+@media (max-width: 760px) {
+  .container {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 0;
+  }
+}

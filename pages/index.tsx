@@ -12,7 +12,6 @@ export default function Home() {
       <Head>
         <title>DevTools - The Ultimate Developer Toolkit</title>
         <meta name="description" content="A collection of powerful developer tools for JSON, API testing, and more." />
-        <link rel="icon" href="/favicon.ico" />
       </Head>
 
       <Navbar />
@@ -30,53 +29,55 @@ export default function Home() {
             icon={FaKey}
             title="JWT Debugger"
             description="Decode and inspect your JSON Web Tokens."
-            href="/tools/jwt-debugger"
+            href="/tools/parsers/jwt-debugger"
           />
           <FeatureCard
             icon={FaCode}
             title="JSON Compare"
             description="Compare two JSON objects and highlight the differences."
-            href="/tools/json"
+            href="/tools/formatters/json?mode=compare"
           />
           <FeatureCard
             icon={FaCodepen}
             title="JSON Tree Viewer"
             description="Visualize your JSON data in a collapsible tree view."
-            href="/tools/json"
+            href="/tools/formatters/json?mode=tree"
           />
           <FeatureCard
             icon={FaRegFileCode}
             title="JSON Formatter"
             description="Beautify and validate your JSON data with ease."
-            href="/tools/json"
+            href="/tools/formatters/json"
           />
           <FeatureCard
             icon={FaExchangeAlt}
             title="Base64 Encoder/Decoder"
             description="Encode and decode Base64 strings."
-            href="/tools/base64"
+            href="/tools/encoders-decoders/base64"
           />
           <FeatureCard
             icon={FaLink}
             title="URL Encoder/Decoder"
             description="Encode and decode URL-safe strings."
-            href="/tools/url-encoder"
+            href="/tools/encoders-decoders/url-encoder"
           />
           <FeatureCard
             icon={FaBolt}
             title="API Testing"
-            description="Test your REST and GraphQL APIs with a simple interface."
-            href="/tools/api-tools"
+            description="Test your REST APIs with a simple interface."
+            href="/tools/networking/api-tools"
           />
           <FeatureCard
             icon={FaAlignLeft}
             title="Code Snippets"
             description="Save and organize your favorite code snippets."
+            href="/tools/snippets"
           />
           <FeatureCard
             icon={FaCheckCircle}
             title="Regex Tester"
             description="Test and debug your regular expressions in real-time."
+            href="/tools/testers/regex"
           />
         </div>
       </main>

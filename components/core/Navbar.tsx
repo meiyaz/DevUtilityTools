@@ -19,9 +19,12 @@ export default function Navbar({ isToolPage = false }) {
             <div className={styles.dropdownContent}>
               <Link href="/tools/encoders-decoders/base64">Base64 Encoder/Decoder</Link>
               <Link href="/tools/encoders-decoders/url-encoder">URL Encoder/Decoder</Link>
-              <Link href="/tools/formatters/json">JSON Formatter</Link>
+              <Link href="/tools/formatters/json">JSON Tools</Link>
               <Link href="/tools/parsers/jwt-debugger">JWT Debugger</Link>
-              <Link href="/tools/networking/api-tools">API Tools</Link>
+              <Link href="/tools/networking/api-tools">API Tester</Link>
+              <Link href="/tools/testers/regex">Regex Tester</Link>
+              <Link href="/tools/snippets">Code Snippets</Link>
+              <Link href="/tools/utils">Utilities</Link>
             </div>
           </div>
         </li>
@@ -29,7 +32,7 @@ export default function Navbar({ isToolPage = false }) {
           <Link href="/docs">Docs</Link>
         </li>
         <li className={styles.navItem}>
-          <a href="https://github.com/your-repo" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://github.com/meiyaz/DevUtilityTools" target="_blank" rel="noopener noreferrer">GitHub</a>
         </li>
       </ul>
     </nav>
