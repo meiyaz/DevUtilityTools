@@ -1,6 +1,7 @@
 import { useState, ChangeEvent, useRef } from 'react';
 import { jwtDecode } from 'jwt-decode';
 import styles from '../../../styles/JWTDebugger.module.css';
+import { readTokenTimes } from '../../../lib/tools';
 import JsonHighlighter from '../../../components/ui/JsonHighlighter';
 
 interface DecodedToken {
@@ -18,7 +19,8 @@ export default function JWTDebugger() {
   const highlighterRef = useRef<HTMLDivElement>(null);
 
   const handleTokenChange = (e: ChangeEvent<HTMLTextAreaElement>) => {
-    const newToken = e.target.value;
+    // Copied from a request it often comes with "Bearer" in front or a line break at the end
+    const newToken = e.target.value.replace(/^\s*(authorization:\s*)?bearer\s+/i, '').trim();
     setToken(newToken);
     setError('');
     setTokenParts({ header: '', payload: '', signature: '' });
@@ -91,6 +93,10 @@ export default function JWTDebugger() {
           ) : (
             <pre className={styles.pre}>{'{}'}</pre>
           )}
+          {readTokenTimes(payload).map((line) => (
+            <p key={line}>{line}</p>
+          ))}
+          {Object.keys(payload).length > 0 && <p>The signature is not checked here, so anybody could have written this token.</p>}
         </div>
       </div>
     </div>

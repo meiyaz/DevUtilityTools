@@ -180,6 +180,17 @@ export function readTime(text: string): Date {
   return date;
 }
 
+// The times in a token are Unix seconds. This says them in words.
+export function readTokenTimes(payload: Record<string, unknown>, now = Date.now()): string[] {
+  const words: [string, string][] = [['iat', 'Issued'], ['nbf', 'Not valid before'], ['exp', '']];
+  return words.flatMap(([name, label]) => {
+    const seconds = payload[name];
+    if (typeof seconds !== 'number' || Number.isNaN(new Date(seconds * 1000).getTime())) return [];
+    const time = new Date(seconds * 1000);
+    return [`${label || (time.getTime() <= now ? 'Expired' : 'Expires')} ${time.toLocaleString(undefined, { dateStyle: 'medium', timeStyle: 'medium' })}`];
+  });
+}
+
 export async function hashText(text: string, algorithm: string): Promise<string> {
   const digest = await crypto.subtle.digest(algorithm, new TextEncoder().encode(text));
   return Array.from(new Uint8Array(digest)).map((b) => b.toString(16).padStart(2, '0')).join('');
